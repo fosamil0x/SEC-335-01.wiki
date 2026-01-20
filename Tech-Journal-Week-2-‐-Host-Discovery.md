@@ -1,4 +1,4 @@
-#Activity 2.1 - Host Discovery
+# Activity 2.1 - Host Discovery
 ## Technical Portion
 * All of my work is documented in week2. I uploaded scripts via Git from my Kali VM to the Code section of this repo.
 
