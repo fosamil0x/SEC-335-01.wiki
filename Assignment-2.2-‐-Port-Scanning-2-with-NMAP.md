@@ -8,3 +8,6 @@ This lab heavily relied on the use of nmap. I was able to experiment with severa
 * --traceroute - traces a path from host to host ! Requires two dashes --traceroute
 * Below is an example of everything put together:
 <img width="620" height="607" alt="image" src="https://github.com/user-attachments/assets/c54ac79b-2398-4233-b1b5-0f8c91d4b677" />
+
+### Reflection
+This lab served as a brief reminder of what NMAP can do. It was able to show me lots of information about different hosts and ports with minimal prior knowledge of the tool. It's clear that NMAP can act as a quick reconnaissance tool when an ethical hacker may want to learn more about what they have open to the public.
