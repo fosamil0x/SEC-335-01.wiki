@@ -42,7 +42,3 @@
 * Are they included in lists such as rockyou? **No, they are more complicated than that.**
 * How can you improve your password tradecraft? **Changing your password every 6 months and using a combination of upper and lowercase, numbers, symbols, and other content can make them difficult to guess or brute force.**
 * What are you doing right? **I would say that using complex passwords is something I'm good about and highly recommend to others.**
-
-
-## Reflection Portion
-* 
