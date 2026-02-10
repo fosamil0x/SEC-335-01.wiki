@@ -42,3 +42,19 @@
 * Are they included in lists such as rockyou? **No, they are more complicated than that.**
 * How can you improve your password tradecraft? **Changing your password every 6 months and using a combination of upper and lowercase, numbers, symbols, and other content can make them difficult to guess or brute force.**
 * What are you doing right? **I would say that using complex passwords is something I'm good about and highly recommend to others.**
+
+
+## Password Screenshots
+### HTTP
+<img width="398" height="192" alt="image" src="https://github.com/user-attachments/assets/fe7aa97e-e3be-4c31-ab8f-80e8b18842e2" />
+
+<img width="396" height="112" alt="image" src="https://github.com/user-attachments/assets/dbef9699-17a9-4c8a-8129-f19f4f55230f" />
+
+<img width="399" height="178" alt="image" src="https://github.com/user-attachments/assets/87f987ec-cda4-4511-be10-71b3d129cc10" />
+
+### SSH
+<img width="578" height="239" alt="image" src="https://github.com/user-attachments/assets/9411b09f-990b-458a-8257-02e95af0bcb1" />
+
+<img width="623" height="470" alt="image" src="https://github.com/user-attachments/assets/52a01b6d-0c07-48ec-a5fb-2857d01db961" />
+
+<img width="629" height="362" alt="image" src="https://github.com/user-attachments/assets/dc2b83e0-4511-4a0f-809f-9a19ca6031b8" />
