@@ -23,3 +23,6 @@
 
 ### Reference for /etc/shadow
 * There are tons of resources for how /etc/shadow works, but this is one that I found useful [here](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)
+
+## Reflection Portion
+* This lab made me think a bit about what secure passwords look like and why it's important to use them. Thankfully I already do that, but it becomes clear why it's so important when it only takes a couple hours to have pretty much full access to a user's account on a vulnerable machine. That being said, it can be a slow and grueling process when trying to crack passwords. It's important to be patient and let things run properly before closing them and trying something different too early. 
