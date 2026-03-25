@@ -1,6 +1,6 @@
 # Activity 10.1 Linux - Permission Vulnerabilities
 ## Technical Portion
-### Finding files based on SUID ermissions
+### Finding files based on SUID permissions
 
 <img width="453" height="652" alt="image" src="https://github.com/user-attachments/assets/06b79e3a-6656-4f50-9ca8-dc9aa3352add" />
 
